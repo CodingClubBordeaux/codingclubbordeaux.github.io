@@ -61,6 +61,10 @@ export default defineConfig({
             items: [{ text: 'Petit Bain', link: '/subject/petit-bain' }],
           },
           {
+            text: 'Réseau',
+            items: [{ text: 'TekNet', link: '/subject/teknet' }],
+          },
+          {
             text: 'JS',
             items: [{text: 'Snake Js', link: 'https://epitech-academy.notion.site/snake-js' },
             ],
